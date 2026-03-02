@@ -1,0 +1,21 @@
+# -------- Node --------
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# -------- Java --------
+target/
+*.class
+*.log
+
+# -------- IDE --------
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+
+# -------- OS --------
+.DS_Store
+Thumbs.db
